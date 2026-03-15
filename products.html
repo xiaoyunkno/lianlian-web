@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品中心 - 莲莲网</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="莲莲网">
+                    <span class="logo-text">莲莲网</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">莲宝首页</a></li>
+                    <li class="active"><a href="products.html">产品中心</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                </ul>
+            </nav>
+            <div class="cart">
+                <a href="javascript:;" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="cart-popup">
+                    <h3 class="cart-title">购物车</h3>
+                    <div class="cart-items">
+                        <!-- 购物车商品会通过JavaScript动态添加 -->
+                        <div class="cart-empty">购物车还是空的哦~</div>
+                    </div>
+                    <div class="cart-bottom">
+                        <div class="cart-total">总计: <span>¥0.00</span></div>
+                        <a href="javascript:;" class="btn btn-sm">结算</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>  
+
+    <!-- 产品分类 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="page-title">产品中心</h2>
+            <div class="category-tabs">
+                <a href="#" class="active" data-category="all">全部产品</a>
+                <a href="#" data-category="lotus">莲子产品</a>
+                <a href="#" data-category="mascot">莲宝文创</a>
+            </div>
+            
+            <!-- 筛选区域 -->
+            <div class="filter">
+                <div class="filter-item">
+                    <span class="filter-title">按价格:</span>
+                    <div class="filter-options">
+                        <a href="#" class="active">全部</a>
+                        <a href="#">低到高</a>
+                        <a href="#">高到低</a>
+                    </div>
+                </div>
+                <div class="filter-item">
+                    <span class="filter-title">按销量:</span>
+                    <div class="filter-options">
+                        <a href="#" class="active">全部</a>
+                        <a href="#">最热销</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 产品列表 -->
+    <section class="product-gallery">
+        <div class="container">
+            <div class="product-grid">
+                <!-- 莲子产品 -->
+                <div class="product-card" data-category="lotus">
+                    <div class="product-img">
+                        <img src="uploads/products/product1_copy.png" alt="养身莲子">
+                    </div>
+                    <div class="product-info">
+                        <h3>养身莲子</h3>
+                        <p class="price">¥39.90</p>
+                        <p class="tag">冻干锁鲜</p>
+                        <div class="product-btns">
+                            <a href="product-detail1.html" class="btn btn-sm">查看详情</a>
+                            <a href="javascript:;" class="btn btn-sm btn-cart">加入购物车</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="mascot">
+                    <div class="product-img">
+                        <img src="uploads/products/product2.png" alt="莲宝钥匙扣">
+                    </div>
+                    <div class="product-info">
+                        <h3>“莲年平安”金属钥匙扣</h3>
+                        <p class="price">¥18.90</p>
+                        <p class="tag">莲宝联名</p>
+                        <div class="product-btns">
+                            <a href="product-detail2.html" class="btn btn-sm">查看详情</a>
+                            <a href="javascript:;" class="btn btn-sm btn-cart">加入购物车</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 文创产品 -->
+                <div class="product-card" data-category="mascot">
+                    <div class="product-img">
+                        <img src="uploads/products/product3.png" alt="莲宝抱枕">
+                    </div>
+                    <div class="product-info">
+                        <h3>莲宝抱枕</h3>
+                        <p class="price">¥59.90</p>
+                        <p class="tag">莲宝同款</p>
+                        <div class="product-btns">
+                            <a href="product-detail3.html" class="btn btn-sm">查看详情</a>
+                            <a href="javascript:;" class="btn btn-sm btn-cart">加入购物车</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 更多产品卡片 -->
+            </div>
+            
+            <!-- 分页 -->
+            <div class="pagination">
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">&gt;</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 底部 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="莲莲网">
+            </div>
+            <div class="footer-info">
+                <p>© 2025 莲莲网 版权所有</p>
+                <p>北京理工大学莲莲看队</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+/* 响应式增强样式 */
+
+/* 全局响应式基础设置 */
+@media (max-width: 1200px) {
+    .container {
+      max-width: 960px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .container {
+      max-width: 720px;
+    }
+    
+    /* 部分元素字体大小缩减 */
+    .banner-text h2 {
+      font-size: 32px;
+    }
+    
+    .section-title {
+      font-size: 26px;
+    }
+    
+    .mascot-text h2 {
+      font-size: 28px;
+    }
+  }
+  
+  /* ===== 平板适配 (768px - 991px) ===== */
+  @media (max-width: 991px) {
+    /* 头部导航栏调整 */
+    .nav li {
+      margin: 0 10px;
+    }
+    
+    .nav a {
+      font-size: 15px;
+    }
+    
+    /* Banner区域修改 */
+    .banner {
+      padding: 40px 0;
+    }
+    
+    .banner-content {
+      flex-direction: column;
+      gap: 30px;
+    }
+    
+    .banner-text {
+      flex: 0 0 100%;
+      padding: 30px;
+      margin-right: 0;
+      margin-left: 0;
+      text-align: center;
+    }
+    
+    .banner-text h2 {
+      display: inline-block;
+    }
+    
+    .banner-text h2::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .banner-text .btn {
+      margin-left: 0;
+    }
+    
+    .slider {
+      flex: 0 0 100%;
+      height: 380px;
+    }
+    
+    /* 产品卡片适配 */
+    .product-card {
+      flex: 0 0 calc(50% - 20px);
+    }
+    
+    /* 莲宝故事区块适配 */
+    .mascot-story .container {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .mascot-img {
+      flex: 0 0 100%;
+      margin-bottom: 30px;
+    }
+    
+    .mascot-text {
+      flex: 0 0 100%;
+    }
+    
+    .mascot-text h2 {
+      display: inline-block;
+    }
+    
+    .mascot-text h2::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    /* 联系我们区块调整 */
+    .contact-item {
+      flex: 0 0 45%;
+      margin-bottom: 20px;
+    }
+  }
+  
+  /* ===== 手机端适配 (576px - 767px) ===== */
+  @media (max-width: 767px) {
+    /* 头部导航移动适配 */
+    .header .container {
+      height: auto;
+      flex-wrap: wrap;
+      padding: 10px 15px;
+    }
+    
+    .logo {
+      flex: 0 0 50%;
+      max-width: 120px;
+    }
+    
+    .logo img {
+      max-height: 45px;
+    }
+    
+    .nav {
+      order: 3;
+      flex: 0 0 100%;
+      margin-top: 15px;
+    }
+    
+    .nav ul {
+      justify-content: center;
+    }
+    
+    .nav li {
+      margin: 0 8px;
+    }
+    
+    .nav a {
+      font-size: 14px;
+    }
+    
+    .cart {
+      flex: 0 0 50%;
+      display: flex;
+      justify-content: flex-end;
+    }
+    
+    .cart-popup {
+      width: 280px;
+      right: -15px;
+    }
+    
+    /* Banner区域进一步简化 */
+    .banner {
+      padding: 30px 0;
+      margin-bottom: 30px;
+    }
+    
+    .banner-text {
+      padding: 25px 20px;
+    }
+    
+    .banner-text h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    
+    .banner-text p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    
+    .banner-text .btn {
+      padding: 10px 25px;
+      font-size: 16px;
+    }
+    
+    .slider {
+      height: 280px;
+    }
+    
+    .slider-arrow {
+      width: 35px;
+      height: 35px;
+      font-size: 16px;
+    }
+    
+    /* 产品区块调整 */
+    .featured-products {
+      padding: 40px 0;
+      margin: 0 10px 40px;
+    }
+    
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+    
+    .product-list {
+      gap: 20px;
+      padding: 0 10px;
+    }
+    
+    .product-card {
+      flex: 0 0 100%;
+    }
+    
+    .product-img {
+      height: 220px;
+    }
+    
+    /* 故事区块进一步简化 */
+    .mascot-story {
+      padding: 40px 0;
+    }
+    
+    .mascot-img::before {
+      top: -10px;
+      left: -10px;
+      width: calc(100% + 20px);
+      height: calc(100% + 20px);
+    }
+    
+    .mascot-text h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    
+    .mascot-text p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    
+    /* 产品详情页适配 */
+    .product-detail .container {
+      flex-direction: column;
+      gap: 30px;
+    }
+    
+    .product-display,
+    .product-info {
+      flex: 0 0 100%;
+    }
+    
+    .product-title {
+      font-size: 22px;
+    }
+    
+    .product-actions {
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .btn-large {
+      width: 100%;
+    }
+    
+    .content-tabs a {
+      padding: 10px 15px;
+      font-size: 14px;
+    }
+    
+    /* 产品列表页适配 */
+    .filter {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 10px;
+    }
+    
+    .filter-item {
+      width: 100%;
+      margin: 5px 0;
+    }
+    
+    .product-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    
+    /* 联系我们区块最小屏适配 */
+    .contact-item {
+      flex: 0 0 100%;
+    }
+  }
+  
+  /* ===== 超小屏幕适配 (<576px) ===== */
+  @media (max-width: 575px) {
+    .container {
+      padding: 0 10px;
+    }
+    
+    /* 头部进一步压缩 */
+    .logo-text {
+      font-size: 14px;
+    }
+    
+    .nav li {
+      margin: 0 5px;
+    }
+    
+    .nav a {
+      font-size: 13px;
+      padding: 5px 0;
+    }
+    
+    /* Banner最小屏适配 */
+    .banner-text h2 {
+      font-size: 24px;
+    }
+    
+    .banner-text p {
+      font-size: 15px;
+    }
+    
+    .slider {
+      height: 220px;
+      border-radius: 15px;
+    }
+    
+    /* 购物车弹出层适配 */
+    .cart-popup {
+      width: 250px;
+      padding: 10px;
+    }
+    
+    .cart-items {
+      max-height: 250px;
+    }
+    
+    .cart-item-img {
+      width: 40px;
+      height: 40px;
+    }
+    
+    /* 购物车内数量控制适配 */
+    .cart-item-quantity-control {
+      margin-top: 5px;
+      display: flex;
+    }
+    
+    .cart-quantity-decrease,
+    .cart-quantity-increase {
+      width: 22px;
+      height: 22px;
+    }
+    
+    .cart-quantity-value {
+      min-width: 20px;
+      font-size: 12px;
+    }
+  }
+  
+  /* 添加菜单按钮和移动版折叠菜单 - 小于640px时使用 */
+  @media (max-width: 640px) {
+    /* 隐藏常规导航，显示菜单图标 */
+    .nav {
+      order: initial;
+      flex: initial;
+      margin-top: 0;
+    }
+    
+    .nav ul {
+      display: none; /* 默认隐藏菜单 */
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 100%;
+      background: #fff;
+      flex-direction: column;
+      padding: 10px 0;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    
+    .nav ul.show {
+      display: flex; /* 点击后显示 */
+    }
+    
+    .nav li {
+      margin: 0;
+      width: 100%;
+      text-align: center;
+    }
+    
+    .nav a {
+      display: block;
+      padding: 10px 0;
+    }
+    
+    /* 创建菜单按钮 */
+    .menu-toggle {
+      display: block;
+      width: 30px;
+      height: 25px;
+      position: relative;
+      cursor: pointer;
+    }
+    
+    .menu-toggle span {
+      display: block;
+      position: absolute;
+      height: 3px;
+      width: 100%;
+      background: #8DC63F;
+      border-radius: 3px;
+      opacity: 1;
+      left: 0;
+      transform: rotate(0deg);
+      transition: .25s ease-in-out;
+    }
+    
+    .menu-toggle span:nth-child(1) {
+      top: 0px;
+    }
+    
+    .menu-toggle span:nth-child(2) {
+      top: 10px;
+    }
+    
+    .menu-toggle span:nth-child(3) {
+      top: 20px;
+    }
+    
+    /* 菜单展开状态图标变化 */
+    .menu-toggle.active span:nth-child(1) {
+      top: 10px;
+      transform: rotate(135deg);
+    }
+    
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+    
+    .menu-toggle.active span:nth-child(3) {
+      top: 10px;
+      transform: rotate(-135deg);
+    }
+    
+    /* 样式上的一些调整 */
+    .header .container {
+      justify-content: space-between;
+      height: 70px;
+      flex-wrap: nowrap;
+    }
+    
+    .logo {
+      flex: 0 0 auto;
+    }
+  }
+  
+  /* 添加菜单按钮的JavaScript代码，可放入main.js中
+  document.addEventListener('DOMContentLoaded', function() {
+    // 创建菜单按钮
+    const nav = document.querySelector('.nav');
+    if (nav && window.innerWidth <= 640) {
+      const menuToggle = document.createElement('div');
+      menuToggle.className = 'menu-toggle';
+      menuToggle.innerHTML = '<span></span><span></span><span></span>';
+      
+      const navUl = nav.querySelector('ul');
+      nav.insertBefore(menuToggle, navUl);
+      
+      // 添加点击事件
+      menuToggle.addEventListener('click', function() {
+        this.classList.toggle('active');
+        navUl.classList.toggle('show');
+      });
+      
+      // 点击链接后关闭菜单
+      const navLinks = nav.querySelectorAll('a');
+      navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+          menuToggle.classList.remove('active');
+          navUl.classList.remove('show');
+        });
+      });
+    }
+  }); */
